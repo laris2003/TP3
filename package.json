@@ -1,0 +1,19 @@
+{
+  "name": "tp3",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "TP3 proyecto - lista de tareas",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"No tests configured.\" && exit 0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "private": false,
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}

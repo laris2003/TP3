@@ -1,0 +1,13 @@
+{
+  "name": "lista-objetos",
+  "version": "1.0.0",
+  "description": "Módulo Lista-objetos para TP3",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"No tests configured for Lista-objetos.\" && exit 0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "private": true
+}
